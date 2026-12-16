@@ -590,7 +590,8 @@ body {
 }
 
 .btn-link {
-    flex: 1;
+    flex: 1 1 0;
+    min-width: 0;
     text-align: center;
     padding: 10px;
     border-radius: var(--radius-sm);
@@ -605,6 +606,7 @@ body {
     align-items: center;
     justify-content: center;
     gap: 6px;
+    white-space: nowrap;
 }
 
 .btn-link:hover {
