@@ -2,6 +2,7 @@ from django.shortcuts import render, redirect
 from django.core.mail import send_mail
 from django.contrib import messages
 from django.conf import settings
+from django.http import FileResponse
 
 def index(request):
     if request.method == "POST":
@@ -33,3 +34,13 @@ def index(request):
         return redirect('/#contact')
 
     return render(request, "index.html")
+
+
+def resume(request):
+    resume_path = settings.BASE_DIR / "static" / "pdf" / "Faraz_Ali_Resume_BEST.pdf"
+    return FileResponse(
+        resume_path.open("rb"),
+        as_attachment=True,
+        filename="Faraz_Ali_Resume_BEST.pdf",
+        content_type="application/pdf",
+    )

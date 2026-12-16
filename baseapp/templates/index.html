@@ -74,8 +74,8 @@
 
             <div class="cta-group">
               <a
-                href="{% static 'pdf/Faraz_Ali_C_Resume.docx' %}"
-                target="_blank"
+                href="{% url 'resume' %}"
+                download="Faraz_Ali_Resume_BEST.pdf"
                 class="btn btn-primary"
               >
                 <i class="fa-solid fa-file-arrow-down"></i> Resume
@@ -181,8 +181,8 @@
               </div>
 
               <a
-                href="{% static 'pdf/Faraz_Ali_C_Resume.docx' %}"
-                target="_blank"
+                href="{% url 'resume' %}"
+                download="Faraz_Ali_Resume_BEST.pdf"
                 class="btn btn-primary"
               >
                 <i class="fa-solid fa-file"></i> View Full Resume
@@ -302,129 +302,84 @@
           </div>
 
           <div class="projects-grid">
-            <!-- Project 1 -->
+            <div class="project-card">
+              <div class="card-glow"></div>
+              <div class="project-header">
+                <div class="project-icon-box">
+                  <i class="fa-solid fa-robot"></i>
+                </div>
+                <span class="project-tag">Oct 2026 – Present</span>
+              </div>
+              <h3>JobHunt: AI Job-Search Agent</h3>
+              <p>
+                Fetches public roles from Greenhouse, Lever, and Ashby, filters
+                them by title, location, and age, then scores each match against
+                a candidate profile with an LLM. One run narrowed 1,735 postings
+                to 11 candidates. Its pluggable Gemini, Anthropic, Groq, and
+                OpenAI-compatible provider layer retries failed batches with
+                exponential backoff. A password-protected React/Vite dashboard
+                uses a FastAPI backend and Neon Postgres to manage runs and
+                applications; the pipeline is covered by 75 automated tests.
+              </p>
+
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>React</span>
+                <span>Neon Postgres</span>
+                <span>LLM APIs</span>
+                <span>Vercel</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/farazalisayyed2728"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-link"
+                >
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+
             <div class="project-card">
               <div class="card-glow"></div>
               <div class="project-header">
                 <div class="project-icon-box">
                   <i class="fa-solid fa-check-to-slot"></i>
                 </div>
-                <span class="project-tag">Full Stack</span>
+                <span class="project-tag">Aug 2025 – Oct 2025</span>
               </div>
-              <h3>Online Voting System</h3>
+              <h3>VoteSphere: Election-Management Platform</h3>
               <p>
-                A secure web-based voting platform featuring role-based access
-                control, voter identity verification, dynamic candidate
-                management, and real-time tally calculation.
+                An educational election platform with voter dashboards, election
+                listings, candidate profiles, and admin/manager workflows for
+                voter approval and audit history. Confirmation-based votes use
+                atomic transactions and a database uniqueness constraint;
+                anonymous ballots keep participation separate from candidate
+                selection. Includes versioned REST endpoints, email
+                verification, sign-in throttling, cached results, and optional
+                Celery/Redis notifications.
               </p>
 
               <div class="tech-tags">
                 <span>Python</span>
                 <span>Django</span>
-                <span>SQLite</span>
-                <span>HTML5</span>
-                <span>CSS3</span>
+                <span>Django REST Framework</span>
+                <span>PostgreSQL</span>
+                <span>Celery</span>
+                <span>Redis</span>
               </div>
 
               <div class="project-actions">
-                <a
-                  href="https://github.com/farazalisayyed2728/"
-                  target="_blank"
-                  class="btn-link"
-                >
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
                 <a
                   href="https://github.com/farazalisayyed2728/Online-Voting-System-Project-"
                   target="_blank"
-                  class="btn-link demo"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-              <div class="card-glow"></div>
-              <div class="project-header">
-                <div class="project-icon-box">
-                  <i class="fa-solid fa-book-bookmark"></i>
-                </div>
-                <span class="project-tag">Productivity</span>
-              </div>
-              <h3>Study Tracker</h3>
-              <p>
-                A goal-driven task management application allowing students to
-                structure learning roadmaps, log study hours, view analytics,
-                and monitor progress.
-              </p>
-
-              <div class="tech-tags">
-                <span>Python</span>
-                <span>Django</span>
-                <span>PostgreSQL</span>
-                <span>HTML5</span>
-              </div>
-
-              <div class="project-actions">
-                <a
-                  href="https://github.com/farazalisayyed2728/"
-                  target="_blank"
+                  rel="noopener noreferrer"
                   class="btn-link"
                 >
                   <i class="fa-brands fa-github"></i> GitHub
-                </a>
-                <a
-                  href="https://github.com/farazalisayyed2728/Study_tracker_app"
-                  target="_blank"
-                  class="btn-link demo"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-              <div class="card-glow"></div>
-              <div class="project-header">
-                <div class="project-icon-box">
-                  <i class="fa-solid fa-address-book"></i>
-                </div>
-                <span class="project-tag">Web App</span>
-              </div>
-              <h3>Contact Book</h3>
-              <p>
-                A responsive CRUD contact manager built to handle structured
-                contact storage, search queries, pagination, and real-time input
-                validation.
-              </p>
-
-              <div class="tech-tags">
-                <span>Python</span>
-                <span>Django</span>
-                <span>SQLite</span>
-                <span>Bootstrap</span>
-              </div>
-
-              <div class="project-actions">
-                <a
-                  href="https://github.com/farazalisayyed2728/"
-                  target="_blank"
-                  class="btn-link"
-                >
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-                <a
-                  href="https://github.com/farazalisayyed2728/Contact_book"
-                  target="_blank"
-                  class="btn-link demo"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
               </div>
             </div>

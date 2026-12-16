@@ -6,6 +6,7 @@ from . import views
 
 urlpatterns = [
     path('', views.index, name='home'),
+    path('resume/', views.resume, name='resume'),
 ]
 
 def index(request):
