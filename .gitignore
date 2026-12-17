@@ -31,3 +31,11 @@ Thumbs.db
 
 # Static files (optional)
 staticfiles/
+
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+*.pyc
