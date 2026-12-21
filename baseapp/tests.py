@@ -27,6 +27,11 @@ class PortfolioPageTests(TestCase):
             response,
             "https://github.com/farazalisayyed2728/LLM-Powered-AI-Portfolio-",
         )
+        self.assertContains(
+            response,
+            "https://llm-powered-ai-portfolio-production.up.railway.app/",
+        )
+        self.assertContains(response, "More about this project")
         self.assertNotContains(response, "Study Tracker")
         self.assertNotContains(response, "Contact Book")
 

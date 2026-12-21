@@ -1,22 +1,23 @@
    /* CSS VARIABLES & DESIGN TOKENS */
   
 :root {
-    --bg-main: #0a0e17;
-    --bg-surface: rgba(16, 23, 38, 0.7);
-    --bg-card: rgba(23, 32, 54, 0.55);
-    --bg-card-hover: rgba(30, 41, 69, 0.75);
+    --bg-main: #f0f8ff;
+    --bg-surface: rgba(231, 215, 186, 0.58);
+    --bg-card: rgba(255, 255, 255, 0.9);
+    --bg-card-hover: #e7d7ba;
     
-    --primary: #38bdf8;
-    --primary-glow: rgba(56, 189, 248, 0.25);
-    --accent: #818cf8;
-    --accent-glow: rgba(129, 140, 248, 0.25);
+    --primary: #1b274a;
+    --primary-glow: rgba(27, 39, 74, 0.16);
+    --accent: #a94c08;
+    --accent-glow: rgba(243, 140, 43, 0.24);
+    --orange: #f38c2b;
     
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --text-sub: #cbd5e1;
+    --text-main: #1b274a;
+    --text-muted: #4b5872;
+    --text-sub: #35425f;
     
-    --border-glass: rgba(255, 255, 255, 0.08);
-    --border-hover: rgba(56, 189, 248, 0.4);
+    --border-glass: rgba(27, 39, 74, 0.12);
+    --border-hover: rgba(243, 140, 43, 0.7);
     
     --font-main: 'Plus Jakarta Sans', sans-serif;
     --font-code: 'Fira Code', monospace;
@@ -62,21 +63,21 @@ body {
 .glow-1 {
     width: 400px;
     height: 400px;
-    background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(243, 140, 43, 0.2) 0%, transparent 70%);
     top: 5%;
     left: -5%;
 }
 .glow-2 {
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, rgba(129, 140, 248, 0.12) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(27, 39, 74, 0.1) 0%, transparent 70%);
     top: 45%;
     right: -10%;
 }
 .glow-3 {
     width: 450px;
     height: 450px;
-    background: radial-gradient(circle, rgba(14, 165, 233, 0.1) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(231, 215, 186, 0.48) 0%, transparent 70%);
     bottom: 5%;
     left: 20%;
 }
@@ -91,14 +92,14 @@ body {
     transform: translateX(-50%);
     width: 90%;
     max-width: 1100px;
-    background: rgba(15, 23, 42, 0.75);
+    background: rgba(27, 39, 74, 0.96);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border: 1px solid var(--border-glass);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 50px;
     padding: 10px 28px;
     z-index: 1000;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 30px rgba(27, 39, 74, 0.2);
 }
 
 .nav-container {
@@ -110,13 +111,13 @@ body {
 .logo {
     font-size: 1.4rem;
     font-weight: 800;
-    color: var(--text-main);
+    color: #ffffff;
     text-decoration: none;
     letter-spacing: 1px;
 }
 
 .logo span {
-    color: var(--primary);
+    color: var(--orange);
 }
 
 .nav-links {
@@ -125,7 +126,7 @@ body {
 }
 
 .nav-link {
-    color: var(--text-muted);
+    color: rgba(255, 255, 255, 0.76);
     text-decoration: none;
     padding: 8px 16px;
     font-size: 0.9rem;
@@ -138,14 +139,14 @@ body {
 }
 
 .nav-link:hover {
-    color: var(--text-main);
-    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
 }
 
 .nav-link.active {
-    color: var(--primary);
-    background: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56, 189, 248, 0.2);
+    color: #ffb15e;
+    background: rgba(243, 140, 43, 0.16);
+    border: 1px solid rgba(243, 140, 43, 0.3);
 }
 
 /* ==========================================================================
@@ -202,11 +203,11 @@ body {
     align-items: center;
     gap: 8px;
     padding: 6px 14px;
-    background: rgba(56, 189, 248, 0.1);
-    border: 1px solid rgba(56, 189, 248, 0.25);
+    background: rgba(243, 140, 43, 0.13);
+    border: 1px solid rgba(243, 140, 43, 0.42);
     border-radius: 20px;
     font-size: 0.8rem;
-    color: var(--primary);
+    color: var(--text-main);
     font-weight: 600;
     margin-bottom: 15px;
 }
@@ -215,8 +216,8 @@ body {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background-color: #22c55e;
-    box-shadow: 0 0 10px #22c55e;
+    background-color: var(--orange);
+    box-shadow: 0 0 10px var(--orange);
 }
 
 .intro {
@@ -233,7 +234,7 @@ body {
 }
 
 .home-left h1 span {
-    color: var(--primary);
+    color: var(--accent);
 }
 
 .typing-role {
@@ -272,24 +273,24 @@ body {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--primary), var(--accent));
-    color: #050b14;
+    background: linear-gradient(135deg, var(--orange), #e7d7ba);
+    color: var(--text-main);
     box-shadow: 0 6px 20px var(--primary-glow);
 }
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+    box-shadow: 0 10px 25px rgba(243, 140, 43, 0.36);
 }
 
 .btn-secondary {
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--bg-card);
     color: var(--text-main);
     border: 1px solid var(--border-glass);
 }
 
 .btn-secondary:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--bg-card-hover);
     transform: translateY(-3px);
 }
 
@@ -336,7 +337,7 @@ body {
     border-radius: var(--radius-lg);
     padding: 14px;
     backdrop-filter: blur(12px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 20px 40px rgba(27, 39, 74, 0.2);
     transition: var(--transition);
 }
 
@@ -360,18 +361,18 @@ body {
 
 .floating-badge {
     position: absolute;
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px solid var(--border-glass);
+    background: rgba(27, 39, 74, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(10px);
     padding: 10px 16px;
     border-radius: 30px;
     font-size: 0.82rem;
     font-weight: 600;
-    color: var(--text-main);
+    color: #ffffff;
     display: flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 10px 25px rgba(27, 39, 74, 0.22);
 }
 
 .badge-top {
@@ -480,7 +481,7 @@ body {
     transform: translateY(-6px);
     background: var(--bg-card-hover);
     border-color: var(--border-hover);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 15px 30px rgba(27, 39, 74, 0.14);
 }
 
 .skill-icon {
@@ -524,7 +525,7 @@ body {
 .project-card:hover {
     transform: translateY(-8px);
     border-color: var(--border-hover);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 20px 40px rgba(27, 39, 74, 0.18);
 }
 
 .project-header {
@@ -538,8 +539,8 @@ body {
     width: 48px;
     height: 48px;
     border-radius: 12px;
-    background: rgba(56, 189, 248, 0.1);
-    color: var(--primary);
+    background: rgba(243, 140, 43, 0.16);
+    color: var(--accent);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -550,7 +551,7 @@ body {
     font-size: 0.75rem;
     padding: 4px 10px;
     border-radius: 20px;
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(231, 215, 186, 0.6);
     color: var(--text-muted);
     font-weight: 500;
 }
@@ -567,6 +568,26 @@ body {
     line-height: 1.6;
 }
 
+.project-details {
+    margin: -8px 0 20px;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.project-details summary {
+    width: fit-content;
+    margin-bottom: 12px;
+    color: var(--accent);
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.project-details p {
+    margin-bottom: 0;
+}
+
 .tech-tags {
     display: flex;
     flex-wrap: wrap;
@@ -577,7 +598,7 @@ body {
 .tech-tags span {
     font-family: var(--font-code);
     font-size: 0.78rem;
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(231, 215, 186, 0.35);
     border: 1px solid var(--border-glass);
     color: var(--accent);
     padding: 4px 10px;
@@ -598,7 +619,7 @@ body {
     text-decoration: none;
     font-size: 0.88rem;
     font-weight: 600;
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--bg-card);
     color: var(--text-main);
     border: 1px solid var(--border-glass);
     transition: var(--transition);
@@ -610,19 +631,19 @@ body {
 }
 
 .btn-link:hover {
-    background: rgba(255, 255, 255, 0.1);
-    color: var(--primary);
+    background: var(--bg-card-hover);
+    color: var(--accent);
 }
 
 .btn-link.demo {
-    background: rgba(56, 189, 248, 0.1);
-    color: var(--primary);
-    border-color: rgba(56, 189, 248, 0.3);
+    background: rgba(243, 140, 43, 0.16);
+    color: var(--text-main);
+    border-color: rgba(243, 140, 43, 0.48);
 }
 
 .btn-link.demo:hover {
-    background: var(--primary);
-    color: #050b14;
+    background: var(--orange);
+    color: var(--text-main);
 }
 
 /* ==========================================================================
@@ -669,15 +690,15 @@ body {
 }
 
 .method-item:hover {
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba(231, 215, 186, 0.38);
 }
 
 .method-icon {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: rgba(56, 189, 248, 0.1);
-    color: var(--primary);
+    background: rgba(243, 140, 43, 0.16);
+    color: var(--accent);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -713,7 +734,7 @@ body {
 .form-group textarea {
     width: 100%;
     padding: 12px 16px;
-    background: rgba(10, 14, 23, 0.7);
+    background: rgba(255, 255, 255, 0.78);
     border: 1px solid var(--border-glass);
     border-radius: var(--radius-sm);
     color: var(--text-main);
