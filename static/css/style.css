@@ -12,12 +12,12 @@
     --accent-glow: rgba(243, 140, 43, 0.24);
     --orange: #f38c2b;
     
-    --text-main: #1b274a;
-    --text-muted: #4b5872;
-    --text-sub: #35425f;
+    --text-main: #000000;
+    --text-muted: #000000;
+    --text-sub: #000000;
     
     --border-glass: rgba(27, 39, 74, 0.12);
-    --border-hover: rgba(243, 140, 43, 0.7);
+    --border-hover: #1b274a;
     
     --font-main: 'Plus Jakarta Sans', sans-serif;
     --font-code: 'Fira Code', monospace;
@@ -44,7 +44,13 @@ html {
 
 body {
     background-color: var(--bg-main);
-    /* background:#1f2339; */
+    background-image:
+        linear-gradient(rgba(240, 248, 255, 0.62), rgba(240, 248, 255, 0.72)),
+        url("../images/portfolio-background.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: var(--text-main);
     font-family: var(--font-main);
     line-height: 1.6;
@@ -398,6 +404,7 @@ body {
     gap: 40px;
     align-items: center;
 }
+
 
 .about-image-card {
     background: var(--bg-card);
