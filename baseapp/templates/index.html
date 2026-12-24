@@ -4,110 +4,70 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> Faraz Ali | Backend Developer</title>
-
-    <!-- Google Fonts -->
+    <meta
+      name="description"
+      content="Faraz Ali is a backend developer building Python, Django, REST API, and SQL applications."
+    />
+    <title>Faraz Ali | Backend Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
       rel="stylesheet"
     />
-
-    <!-- FontAwesome Icons -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
-
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="{% static 'css/style.css' %}" />
   </head>
   <body>
-    <!-- Ambient Background Glows -->
     <div class="bg-glow glow-1"></div>
     <div class="bg-glow glow-2"></div>
     <div class="bg-glow glow-3"></div>
 
-    <!-- Navigation -->
     <nav class="navbar" id="navbar">
       <div class="nav-container">
         <a href="#home" class="logo">FARAZ<span>.</span></a>
         <div class="nav-links">
-          <a href="#home" class="nav-link active"
-            ><i class="fa-solid fa-house"></i> <span>Home</span></a
-          >
-          <a href="#about" class="nav-link"
-            ><i class="fa-solid fa-user"></i> <span>About</span></a
-          >
-          <a href="#skills" class="nav-link"
-            ><i class="fa-solid fa-code"></i> <span>Skills</span></a
-          >
-          <a href="#projects" class="nav-link"
-            ><i class="fa-solid fa-briefcase"></i> <span>Projects</span></a
-          >
-          <a href="#contact" class="nav-link"
-            ><i class="fa-solid fa-envelope"></i> <span>Contact</span></a
-          >
+          <a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> <span>Home</span></a>
+          <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> <span>About</span></a>
+          <a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> <span>Skills</span></a>
+          <a href="#projects" class="nav-link"><i class="fa-solid fa-briefcase"></i> <span>Projects</span></a>
+          <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> <span>Contact</span></a>
         </div>
       </div>
     </nav>
 
-    <!-- Main Content Container -->
     <main>
-      <!-- ================= HOME ================= -->
       <section id="home" class="section home-section">
         <div class="section-container home-grid">
           <div class="home-left">
-            <div class="badge">
-              <span class="badge-dot"></span> Available for Opportunities
-            </div>
+            <div class="badge"><span class="badge-dot"></span> Available for Opportunities</div>
             <p class="intro">Hi, I'm</p>
             <h1 class="glitch-text">FARAZ <span>ALI</span></h1>
             <h2 class="typing-role">&lt;Backend Developer&gt;</h2>
-
             <p class="home-description">
               I build secure, scalable, and efficient backend applications using
               Python &amp; Django. Specialized in designing robust REST APIs,
               optimizing databases, and solving complex architectural problems.
             </p>
-
             <div class="cta-group">
-              <a
-                href="{% url 'resume' %}"
-                download="Faraz_Ali_Resume_BEST.pdf"
-                class="btn btn-primary"
-              >
+              <a href="{% url 'resume' %}" download="Faraz_Ali_Resume_BEST.pdf" class="btn btn-primary">
                 <i class="fa-solid fa-file-arrow-down"></i> Resume
               </a>
               <a href="#contact" class="btn btn-secondary">
                 Contact Me <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
-
             <div class="social-links">
-              <a
-                href="https://github.com/farazalisayyed2728"
-                target="_blank"
-                aria-label="GitHub"
-                class="social-icon"
-              >
+              <a href="https://github.com/farazalisayyed2728" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
                 <i class="fa-brands fa-github"></i>
               </a>
-              <a
-                href="https://www.linkedin.com/in/faraz-ali-2728t"
-                target="_blank"
-                aria-label="LinkedIn"
-                class="social-icon"
-              >
+              <a href="https://www.linkedin.com/in/faraz-ali-2728t" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
                 <i class="fa-brands fa-linkedin-in"></i>
               </a>
-              <a
-                href="https://www.instagram.com/codewithfax"
-                target="_blank"
-                aria-label="Instagram"
-                class="social-icon"
-              >
+              <a href="https://www.instagram.com/codewithfax" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
                 <i class="fa-brands fa-instagram"></i>
               </a>
             </div>
@@ -119,37 +79,28 @@
                 <div class="profile-image-box">
                   <img src="{% static 'images/spidy.jpg' %}" alt="Faraz Ali" />
                 </div>
-                <div class="floating-badge badge-top">
-                  <i class="fa-brands fa-python"></i> Python / Django
-                </div>
-                <div class="floating-badge badge-bottom">
-                  <i class="fa-solid fa-database"></i> REST APIs &amp; SQL
-                </div>
+                <div class="floating-badge badge-top"><i class="fa-brands fa-python"></i> Python / Django</div>
+                <div class="floating-badge badge-bottom"><i class="fa-solid fa-database"></i> REST APIs &amp; SQL</div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ================= ABOUT ================= -->
       <section id="about" class="section">
         <div class="section-container">
           <div class="section-heading">
             <span class="sub-title">Get To Know Me</span>
             <h2>About <span>Me</span></h2>
           </div>
-
           <div class="about-grid">
             <div class="about-image-card">
               <div class="about-img-box">
                 <img src="{% static 'images/spidy.jpg' %}" alt="Faraz Ali" />
               </div>
             </div>
-
             <div class="about-text-card">
-              <h3>
-                Passionate about scalable systems &amp; backend architecture.
-              </h3>
+              <h3>Passionate about scalable systems &amp; backend architecture.</h3>
               <p>
                 I am an aspiring Backend Developer with a deep interest in
                 software engineering, REST API design, database normalization,
@@ -160,31 +111,13 @@
                 scales effectively, runs securely, and integrates seamlessly
                 with client-side applications.
               </p>
-
               <div class="info-pill-grid">
-                <div class="info-pill">
-                  <span class="label">Name</span>
-                  <span class="value">Faraz Ali</span>
-                </div>
-                <div class="info-pill">
-                  <span class="label">Role</span>
-                  <span class="value">Backend Developer , AI Engineer</span>
-                </div>
-                <div class="info-pill">
-                  <span class="label">Primary Stack</span>
-                  <span class="value">Python, Django, SQL , AI/LLM</span>
-                </div>
-                <div class="info-pill">
-                  <span class="label">Focus</span>
-                  <span class="value"> DSA , HLD , AI Integrity , REST APIs &amp; Architecture</span>
-                </div>
+                <div class="info-pill"><span class="label">Name</span><span class="value">Faraz Ali</span></div>
+                <div class="info-pill"><span class="label">Role</span><span class="value">Backend Developer</span></div>
+                <div class="info-pill"><span class="label">Primary Stack</span><span class="value">Python, Django, SQL</span></div>
+                <div class="info-pill"><span class="label">Focus</span><span class="value">REST APIs &amp; Architecture</span></div>
               </div>
-
-              <a
-                href="{% url 'resume' %}"
-                download="Faraz_Ali_Resume_BEST.pdf"
-                class="btn btn-primary"
-              >
+              <a href="{% url 'resume' %}" download="Faraz_Ali_Resume_BEST.pdf" class="btn btn-primary">
                 <i class="fa-solid fa-file"></i> View Full Resume
               </a>
             </div>
@@ -192,131 +125,78 @@
         </div>
       </section>
 
-      <!-- ================= SKILLS ================= -->
       <section id="skills" class="section">
         <div class="section-container">
           <div class="section-heading">
             <span class="sub-title">Technical Expertise</span>
             <h2>My <span>Skills</span></h2>
           </div>
-
           <div class="skills-grid">
             <div class="skill-card">
               <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
               <h3>Python</h3>
-              <p>
-                OOP, data structures, backend automation, and algorithmic
-                problem solving.
-              </p>
+              <p>OOP, data structures, backend automation, and algorithmic problem solving.</p>
             </div>
-
             <div class="skill-card">
               <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
               <h3>Data Structures &amp; Algorithms</h3>
-              <p>
-                Core data structures, algorithmic problem solving, and
-                complexity-aware solutions.
-              </p>
+              <p>Core data structures, algorithmic problem solving, and complexity-aware solutions.</p>
             </div>
-
             <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fa-solid fa-diagram-project"></i>
-              </div>
+              <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
               <h3>High-Level Design</h3>
-              <p>
-                Designing scalable application architecture, service
-                boundaries, and reliable data flows.
-              </p>
+              <p>Scalable application architecture, service boundaries, and reliable data flows.</p>
             </div>
-
             <div class="skill-card">
               <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
               <h3>Django</h3>
-              <p>
-                MVC/MVT architecture, ORM optimization, auth workflows, and
-                middlewares.
-              </p>
+              <p>MVC/MVT architecture, ORM optimization, auth workflows, and middlewares.</p>
             </div>
-
             <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fa-solid fa-network-wired"></i>
-              </div>
+              <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
               <h3>REST APIs</h3>
-              <p>
-                Django REST Framework (DRF), token auth, CRUD endpoints, and
-                serialization.
-              </p>
+              <p>Django REST Framework, token auth, CRUD endpoints, and serialization.</p>
             </div>
             <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fa-brands fa-docker"></i>
-              </div>
-
+              <div class="skill-icon"><i class="fa-brands fa-docker"></i></div>
               <h3>Docker</h3>
-
-              <p>
-                Docker containers, images, networking, and orchestration with
-                Docker Compose.
-              </p>
+              <p>Docker containers, images, networking, and Docker Compose.</p>
             </div>
             <div class="skill-card">
               <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
               <h3>Databases</h3>
-              <p>
-                PostgreSQL, SQLite, schema design, relational integrity, and
-                query tuning.
-              </p>
+              <p>PostgreSQL, SQLite, schema design, relational integrity, and query tuning.</p>
             </div>
-
             <div class="skill-card">
               <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
               <h3>Core HTML &amp; CSS</h3>
-              <p>
-                Semantic markup, responsive layouts, flexbox/grid, and modern
-                animations.
-              </p>
+              <p>Semantic markup, responsive layouts, flexbox/grid, and modern animations.</p>
             </div>
-
             <div class="skill-card">
               <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
               <h3>Git &amp; GitHub</h3>
-              <p>
-                Version control, branch management, CI/CD basics, and remote
-                repositories.
-              </p>
+              <p>Version control, branch management, CI/CD basics, and remote repositories.</p>
             </div>
-
             <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fa-solid fa-shield-halved"></i>
-              </div>
+              <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
               <h3>Security &amp; Auth</h3>
-              <p>
-                CSRF protection, secure sessions, password hashing, and
-                role-based access.
-              </p>
+              <p>CSRF protection, secure sessions, password hashing, and role-based access.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ================= PROJECTS ================= -->
       <section id="projects" class="section">
         <div class="section-container">
           <div class="section-heading">
             <span class="sub-title">Portfolio Showcase</span>
             <h2>Featured <span>Projects</span></h2>
           </div>
-
           <div class="projects-grid">
             <div class="project-card">
               <div class="card-glow"></div>
               <div class="project-header">
-                <div class="project-icon-box">
-                  <i class="fa-solid fa-robot"></i>
-                </div>
+                <div class="project-icon-box"><i class="fa-solid fa-robot"></i></div>
                 <span class="project-tag">Oct 2026 – Present</span>
               </div>
               <h3>JobHunt: AI Job-Search Agent</h3>
@@ -324,39 +204,19 @@
                 Fetches public roles from Greenhouse, Lever, and Ashby, filters
                 them by title, location, and age, then scores each match against
                 a candidate profile with an LLM. One run narrowed 1,735 postings
-                to 11 candidates. Its pluggable Gemini, Anthropic, Groq, and
-                OpenAI-compatible provider layer retries failed batches with
-                exponential backoff. A password-protected React/Vite dashboard
-                uses a FastAPI backend and Neon Postgres to manage runs and
-                applications; the pipeline is covered by 75 automated tests.
+                to 11 candidates. A password-protected React/Vite dashboard uses
+                a FastAPI backend and Neon Postgres to manage runs and applications.
               </p>
-
               <div class="tech-tags">
-                <span>Python</span>
-                <span>FastAPI</span>
-                <span>React</span>
-                <span>Neon Postgres</span>
-                <span>LLM APIs</span>
-                <span>Vercel</span>
+                <span>Python</span><span>FastAPI</span><span>React</span>
+                <span>Neon Postgres</span><span>LLM APIs</span><span>Vercel</span>
               </div>
-
               <div class="project-actions">
-                <a
-                  href="https://github.com/farazalisayyed2728/Personal_job_search_agent"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-link"
-                >
+                <a href="https://github.com/farazalisayyed2728/Personal_job_search_agent" target="_blank" rel="noopener noreferrer" class="btn-link">
                   <i class="fa-brands fa-github"></i> GitHub
                 </a>
-                <a
-                  href="https://personal-job-search-agent-9l7d-ewsmzzv1t-solo-ebd0.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-link demo"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <a href="https://personal-job-search-agent-9l7d-ewsmzzv1t-solo-ebd0.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-link demo">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
               </div>
             </div>
@@ -364,9 +224,7 @@
             <div class="project-card">
               <div class="card-glow"></div>
               <div class="project-header">
-                <div class="project-icon-box">
-                  <i class="fa-solid fa-check-to-slot"></i>
-                </div>
+                <div class="project-icon-box"><i class="fa-solid fa-check-to-slot"></i></div>
                 <span class="project-tag">Aug 2025 – Oct 2025</span>
               </div>
               <h3>VoteSphere: Election-Management Platform</h3>
@@ -374,39 +232,18 @@
                 An educational election platform with voter dashboards, election
                 listings, candidate profiles, and admin/manager workflows for
                 voter approval and audit history. Confirmation-based votes use
-                atomic transactions and a database uniqueness constraint;
-                anonymous ballots keep participation separate from candidate
-                selection. Includes versioned REST endpoints, email
-                verification, sign-in throttling, cached results, and optional
-                Celery/Redis notifications.
+                atomic transactions and a database uniqueness constraint.
               </p>
-
               <div class="tech-tags">
-                <span>Python</span>
-                <span>Django</span>
-                <span>Django REST Framework</span>
-                <span>PostgreSQL</span>
-                <span>Celery</span>
-                <span>Redis</span>
+                <span>Python</span><span>Django</span><span>Django REST Framework</span>
+                <span>PostgreSQL</span><span>Celery</span><span>Redis</span>
               </div>
-
               <div class="project-actions">
-                <a
-                  href="https://github.com/farazalisayyed2728/Online-Voting-System-Project-"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-link"
-                >
+                <a href="https://github.com/farazalisayyed2728/Online-Voting-System-Project-" target="_blank" rel="noopener noreferrer" class="btn-link">
                   <i class="fa-brands fa-github"></i> GitHub
                 </a>
-                <a
-                  href="https://online-voting-system-project-d3vp8a0xz-solo-ebd0.vercel.app/login/?next=/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-link demo"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <a href="https://online-voting-system-project-d3vp8a0xz-solo-ebd0.vercel.app/login/?next=/" target="_blank" rel="noopener noreferrer" class="btn-link demo">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
               </div>
             </div>
@@ -414,56 +251,25 @@
             <div class="project-card">
               <div class="card-glow"></div>
               <div class="project-header">
-                <div class="project-icon-box">
-                  <i class="fa-solid fa-comments"></i>
-                </div>
+                <div class="project-icon-box"><i class="fa-solid fa-comments"></i></div>
                 <span class="project-tag">Nov 2026 – Dec 2026</span>
               </div>
               <h3>LLM-Powered AI Portfolio</h3>
               <p>
                 An interactive, LLM-powered personal portfolio that allows
-                recruiters, hiring managers, and visitors to interact with an
-                AI assistant to learn about a candidate's professional
-                background.
+                recruiters, hiring managers, and visitors to interact with an AI
+                assistant and learn about a candidate's skills, experience,
+                projects, education, and achievements.
               </p>
-              <details class="project-details">
-                <summary>More about this project</summary>
-                <p>
-                  Instead of navigating through traditional portfolio sections,
-                  users can ask questions in natural language about the
-                  candidate's skills, technical expertise, educational
-                  background, projects, work experience, and achievements.
-                  <br /><br />
-                  The AI assistant uses the candidate's resume as its knowledge
-                  source to generate context-aware, relevant responses to user
-                  queries. It acts as a virtual representative of the candidate,
-                  providing instant answers to questions such as:
-                </p>
-              </details>
-
               <div class="tech-tags">
-                <span>LLMs</span>
-                <span>Resume-grounded Context</span>
-                <span>Recruiter Q&amp;A</span>
+                <span>LLMs</span><span>Resume-grounded Context</span><span>Recruiter Q&amp;A</span>
               </div>
-
               <div class="project-actions">
-                <a
-                  href="https://github.com/farazalisayyed2728/LLM-Powered-AI-Portfolio-"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-link"
-                >
+                <a href="https://github.com/farazalisayyed2728/LLM-Powered-AI-Portfolio-" target="_blank" rel="noopener noreferrer" class="btn-link">
                   <i class="fa-brands fa-github"></i> GitHub
                 </a>
-                <a
-                  href="https://llm-powered-ai-portfolio-production.up.railway.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-link demo"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <a href="https://llm-powered-ai-portfolio-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="btn-link demo">
+                  Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
               </div>
             </div>
@@ -471,109 +277,39 @@
         </div>
       </section>
 
-      <!-- ================= CONTACT ================= -->
       <section id="contact" class="section">
         <div class="section-container">
           <div class="section-heading">
             <span class="sub-title">Let's Connect</span>
             <h2>Contact <span>Me</span></h2>
           </div>
-
           <div class="contact-grid">
             <div class="contact-card info-panel">
               <h3>Let's build something scalable.</h3>
-              <p>
-                Have an open role, freelance project, or API architecture
-                inquiry? Send a message and I'll respond promptly.
-              </p>
-
+              <p>Have an open role or freelance project? Send a message and I'll respond promptly.</p>
               <div class="contact-methods">
                 <a href="mailto:sayyedfarazali4@gmail.com" class="method-item">
-                  <div class="method-icon">
-                    <i class="fa-solid fa-envelope"></i>
-                  </div>
-                  <div>
-                    <span class="label">Email</span>
-                    <span class="value">sayyedfarazali4@gmail.com</span>
-                  </div>
+                  <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                  <div><span class="label">Email</span><span class="value">sayyedfarazali4@gmail.com</span></div>
                 </a>
-
                 <div class="method-item">
-                  <div class="method-icon">
-                    <i class="fa-solid fa-location-dot"></i>
-                  </div>
-                  <div>
-                    <span class="label">Location</span>
-                    <span class="value">India</span>
-                  </div>
+                  <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                  <div><span class="label">Location</span><span class="value">India</span></div>
                 </div>
-
-                <a
-                  href="https://www.linkedin.com/in/faraz-ali-2728t"
-                  target="_blank"
-                  class="method-item"
-                >
-                  <div class="method-icon">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                  </div>
-                  <div>
-                    <span class="label">LinkedIn</span>
-                    <span class="value">Connect on LinkedIn</span>
-                  </div>
+                <a href="https://www.linkedin.com/in/faraz-ali-2728t" target="_blank" rel="noopener noreferrer" class="method-item">
+                  <div class="method-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                  <div><span class="label">LinkedIn</span><span class="value">Connect on LinkedIn</span></div>
                 </a>
               </div>
             </div>
-
             <div class="contact-card form-panel">
-              <form method="POST">
+              <form method="POST" action="{% url 'home' %}">
                 {% csrf_token %}
-                <div class="form-group">
-                  <label for="name">Your Name</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="John Doe"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <label for="email">Your Email</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="john@example.com"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <label for="subject">Subject</label>
-                  <input
-                    type="text"
-                    id="subject"
-                    name="subject"
-                    placeholder="Project Discussion / Job Inquiry"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <label for="message">Message</label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Tell me about your project..."
-                    required
-                  ></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-primary submit-btn">
-                  <i class="fa-solid fa-paper-plane"></i> Send Message
-                </button>
+                <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="John Doe" required /></div>
+                <div class="form-group"><label for="email">Your Email</label><input type="email" id="email" name="email" placeholder="john@example.com" required /></div>
+                <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Project Discussion / Job Inquiry" required /></div>
+                <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea></div>
+                <button type="submit" class="btn btn-primary submit-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
               </form>
             </div>
           </div>
@@ -581,30 +317,20 @@
       </section>
     </main>
 
-    <!-- Footer -->
     <footer>
       <p>&copy; 2026 Faraz Ali. Built with Django &amp; Modern CSS.</p>
     </footer>
 
-    <!-- Active Link Scroll Spy Script -->
     <script>
       const sections = document.querySelectorAll("section");
       const navLinks = document.querySelectorAll(".nav-link");
-
       window.addEventListener("scroll", () => {
         let current = "";
         sections.forEach((section) => {
-          const sectionTop = section.offsetTop - 120;
-          if (window.pageYOffset >= sectionTop) {
-            current = section.getAttribute("id");
-          }
+          if (window.pageYOffset >= section.offsetTop - 120) current = section.id;
         });
-
         navLinks.forEach((link) => {
-          link.classList.remove("active");
-          if (link.getAttribute("href") === `#${current}`) {
-            link.classList.add("active");
-          }
+          link.classList.toggle("active", link.getAttribute("href") === `#${current}`);
         });
       });
     </script>
