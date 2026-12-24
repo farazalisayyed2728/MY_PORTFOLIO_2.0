@@ -840,3 +840,54 @@ body {
 .nav-link.active {
     color: #ffb15e;
 }
+
+.btn-primary {
+    background: linear-gradient(135deg, #f38c2b, #e7d7ba);
+    color: #1b274a;
+}
+
+.btn-primary:hover {
+    color: #1b274a;
+    box-shadow: 0 10px 25px rgba(243, 140, 43, 0.4);
+}
+
+.floating-badge {
+    color: #ffffff;
+}
+
+.floating-badge i {
+    color: #ffd166;
+}
+
+.btn-secondary {
+    background: #e7d7ba;
+    color: #1b274a;
+    border: 1px solid rgba(27, 39, 74, 0.24);
+    box-shadow: 0 6px 18px rgba(27, 39, 74, 0.12);
+}
+
+.btn-secondary:hover {
+    background: #f38c2b;
+    color: #1b274a;
+    border-color: #f38c2b;
+}
+
+.form-group input,
+.form-group textarea {
+    background: rgba(255, 255, 255, 0.94);
+    color: #1b274a;
+    border-color: rgba(27, 39, 74, 0.22);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #4b5872;
+    opacity: 1;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    background: #ffffff;
+    border-color: #1b274a;
+    box-shadow: 0 0 0 3px rgba(27, 39, 74, 0.14);
+}
